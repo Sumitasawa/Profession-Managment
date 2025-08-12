@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Manager</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h2>New Employees</h2>
+
+    <div>
+        <label for="name">Enter Name</label>
+        <input id="name" type="text" placeholder="Enter Name" required>
+        <label for="profession">Enter Profession</label>
+        <input id="profession" type="text" required placeholder="Enter Profession">
+        <label for="age">Enter Age</label>
+        <input id="age" type="number" required placeholder="Enter Age">
+        <br>
+        <button onclick="addEmployee()">Add User</button>
+    </div>
+
+    <p id="msg"></p>
+
+    <h2>Added Employees</h2>
+    <div id="employeelist">
+        <p></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
